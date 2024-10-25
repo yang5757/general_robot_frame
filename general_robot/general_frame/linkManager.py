@@ -35,8 +35,8 @@ class LinkManager(ModelTemplate):
     def loading(self) -> None:
         super().loading()
 
-    def setLink(self, link:LinkInterface) -> None:
-        self.__link = link
+    # def setLink(self, link:LinkInterface) -> None:
+    #     self.__link = link
 
 
     def addLink(self, link:LinkInterface) ->None:
